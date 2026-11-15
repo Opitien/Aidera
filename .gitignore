@@ -25,3 +25,7 @@ branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
 config.bat
+# never commit real env files
+.env
+.env.*
+!.env.example
